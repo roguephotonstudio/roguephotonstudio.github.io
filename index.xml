@@ -6,7 +6,39 @@
     <description>Recent content on Rogue Photon</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 26 Jun 2026 11:36:59 +0200</lastBuildDate><atom:link href="https://roguephoton.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 11:50:57 +0100</lastBuildDate><atom:link href="https://roguephoton.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>More Polish</title>
+      <link>https://roguephoton.com/posts/more-polish/</link>
+      <pubDate>Tue, 08 Dec 2026 11:50:57 +0100</pubDate>
+      
+      <guid>https://roguephoton.com/posts/more-polish/</guid>
+      
+      <description>&lt;style&gt;
+  .video-mobile {
+    display: none;
+  }
+
+  .video-desktop {
+    display: block;
+  }
+
+  @media (max-width: 768px) {
+    .video-desktop {
+      display: none;
+    }
+    .video-mobile {
+      display: block;
+    }
+  }
+&lt;/style&gt;
+&lt;h1 id=&#34;making-the-battlefield-feel-like-a-game&#34;&gt;Making the Battlefield Feel Like a Game&lt;/h1&gt;
+&lt;p&gt;This update is mostly about presentation and player interaction. The core gameplay systems are already in place,
+so I&amp;rsquo;ve been focusing on making the battlefield easier to navigate, designing the UI, and making the game
+feel like an actual game I&amp;rsquo;ve had in my head since the beginning.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>Early Polish Stage</title>
       <link>https://roguephoton.com/posts/early-polish-stage/</link>
